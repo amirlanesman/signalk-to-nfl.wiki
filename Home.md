@@ -31,8 +31,9 @@ Welcome to the signalk-to-nfl plugin wiki
 ![image](https://user-images.githubusercontent.com/86628605/207376462-1d522811-5101-40a5-85e6-b3a9816148b8.png)
 
 ### Installing the nfl-Plugin
-1.     In Appstore of SignalK search and install “signal-to-nfl”
+1. In Appstore of SignalK search and install “signal-to-nfl”
 ![image](https://user-images.githubusercontent.com/86628605/207377238-577a0894-d4ac-49be-a7eb-2cf0ea73bd05.png)
+
 2.	After Install reboot
 3.	HINT: Generate a Emailadress at zohomail.com to sent your tracks
 4.	In “Server” -> “Plugin Config” 
