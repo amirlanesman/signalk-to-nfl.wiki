@@ -39,6 +39,7 @@ Welcome to the signalk-to-nfl plugin wiki
 ![image](https://user-images.githubusercontent.com/86628605/207377322-a4672d48-c144-448a-827b-ef66c07bcb70.png)
 
 5.	Access your profile in https://www.noforeignland.com/settings
+
 6.	Click boat tracking:
 ![image](https://user-images.githubusercontent.com/86628605/207377504-42fb5d85-d3af-4977-910b-2b2a0c855e91.png)
 
