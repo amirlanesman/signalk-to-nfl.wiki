@@ -35,7 +35,9 @@ Welcome to the signalk-to-nfl plugin wiki
 ![image](https://user-images.githubusercontent.com/86628605/207377238-577a0894-d4ac-49be-a7eb-2cf0ea73bd05.png)
 
 2.	After Install reboot
+
 3.	HINT: Generate a Emailadress at zohomail.com to sent your tracks
+
 4.	In “Server” -> “Plugin Config” 
 ![image](https://user-images.githubusercontent.com/86628605/207377322-a4672d48-c144-448a-827b-ef66c07bcb70.png)
 
@@ -46,6 +48,7 @@ Welcome to the signalk-to-nfl plugin wiki
 ![image](https://user-images.githubusercontent.com/86628605/207377504-42fb5d85-d3af-4977-910b-2b2a0c855e91.png)
 
 7. 	Add your Email address at “GFX Imports” and “Email”
+
 8.	Check in Zohomail if position Reports are sent (here every 30min when movement)
 ![image](https://user-images.githubusercontent.com/86628605/207377591-6c178950-c628-4e53-9fd8-784d5b7582e2.png)
 
